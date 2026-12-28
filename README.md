@@ -4,7 +4,7 @@ This repository holds **only the published project page** for BitSift: a private
 fully offline Windows app that finds documents by their words, their meaning or
 their name, with no account, no cloud and no network connection.
 
-**The page:** https://harshvmahawar.github.io/bitsift-demo/
+**The page:** https://harshvmahawar.github.io/bitsift-project-page/
 
 It is a write-up, not a running application. The page carries a film of the real
 app, the engineering problems the project ran into, and the measurements — our
